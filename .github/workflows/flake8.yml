@@ -15,7 +15,7 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v3
+        uses: actions/checkout@v7
 
       # Pinned to the Python line Enigma2 boxes actually run (pre-3.12).
       # Python 3.12 (PEP 701) relaxed f-string grammar to allow arbitrary
@@ -26,7 +26,7 @@ jobs:
       # runtime, so checking on a newer Python here would silently pass
       # code that crashes on the actual target device.
       - name: Set up Python
-        uses: actions/setup-python@v4
+        uses: actions/setup-python@v7
         with:
           python-version: "3.9"
 
