@@ -26,9 +26,9 @@ jobs:
       # runtime, so checking on a newer Python here would silently pass
       # code that crashes on the actual target device.
       - name: Set up Python
-        uses: actions/setup-python@v7
+        uses: actions/setup-python@v5
         with:
-          python-version: "3.9"
+          python-version: "3.10"
 
       - name: Install linters
         run: |
