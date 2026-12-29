@@ -16,6 +16,7 @@ from .superenalotto_screen import SuperenalottoScreen
 from ..core.update import update_archive
 from ..core.update_superenalotto import download_and_convert_se
 from .. import _, get_skin_override
+from ..updater import UpdateNotifier
 
 
 class LottoMainScreen(Screen):
@@ -51,6 +52,7 @@ class LottoMainScreen(Screen):
             },
             -1
         )
+        self.onLayoutFinish.append(UpdateNotifier(self).start)
 
     def smorfia_closed(self, result=None):
         pass

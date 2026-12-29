@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/OwnerPlugins/LottoStats">
-    <img src="https://img.shields.io/badge/Version-1.0-blue.svg" alt="Version">
+    <img src="https://img.shields.io/badge/Version-1.3-blue.svg" alt="Version">
   </a>
 
   <a href="https://www.enigma2.net">
