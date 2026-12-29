@@ -1,13 +1,5 @@
 msgid ""
-msgstr ""
-"Project-Id-Version: enigma 2\n"
-"PO-Revision-Date: 2026-10-14 13:44+0000\n"
-"Last-Translator:  <EMAIL@ADDRESS>\n"
-"Language-Team: Persian <translation-team-fa@lists.sourceforge.net>\n"
-"Language: fa\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=ASCII\n"
-"Content-Transfer-Encoding: 8bit\n"
+msgstr "Project-Id-Version: enigma 2\nPO-Revision-Date: 2026-10-14 13:44+0000\nLast-Translator:  <EMAIL@ADDRESS>\nLanguage-Team: Persian <translation-team-fa@lists.sourceforge.net>\nLanguage: fa\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\n"
 
 # LottoStatistiche translations
 # Copyright (C) 2025 Lululla Team
@@ -41,8 +33,8 @@ msgstr "دهان گل سرخ"
 msgid "Brutto"
 msgstr "بد"
 
-msgid "COLD NUMBERS (least drawn):\\\\\\\\n"
-msgstr "اعداد سرد (کمترین ترسیم شده):\\\\\\\\\\\\\\\\n"
+msgid "COLD NUMBERS (least drawn):\n"
+msgstr "اعداد سرد (کمترین ترسیم شده):\n"
 
 msgid "Cacciatore"
 msgstr "بازیکن فوتبال"
@@ -140,8 +132,8 @@ msgstr "برادر"
 msgid "Fune"
 msgstr "طناب"
 
-msgid "GENERAL STATISTICS:\\\\\\\\n"
-msgstr "آمار عمومی:\\\\\\\\\\\\\\\\n"
+msgid "GENERAL STATISTICS:\n"
+msgstr "آمار عمومی:\n"
 
 msgid "Gatta"
 msgstr "گربه"
@@ -155,8 +147,8 @@ msgstr "گرانده"
 msgid "Guardia"
 msgstr "گاردیا"
 
-msgid "HOT NUMBERS (most drawn):\\\\\\\\n"
-msgstr "اعداد داغ (بیشترین ترسیم شده):\\\\\\\\\\\\\\\\n"
+msgid "HOT NUMBERS (most drawn):\n"
+msgstr "اعداد داغ (بیشترین ترسیم شده):\n"
 
 msgid "Italia"
 msgstr "ایتالیا"
@@ -182,8 +174,8 @@ msgstr "خطای آپدیت لوتو"
 msgid "MAIN MENU - LOTTO STATISTICS"
 msgstr "منوی اصلی - آمار لوتو"
 
-msgid "MAX DELAYS:\\\\\\\\n"
-msgstr "حداکثر تاخیر:\\\\\\\\\\\\\\\\n"
+msgid "MAX DELAYS:\n"
+msgstr "حداکثر تاخیر:\n"
 
 msgid "Madonna"
 msgstr "مدونا"
@@ -245,8 +237,8 @@ msgstr "چشم"
 msgid "Oste"
 msgstr "پنیر"
 
-msgid "PREDICTIONS (6 numbers):\\\\\\\\n"
-msgstr "پیش بینی ها (6 شماره):\\\\\\\\\\\\\\\\n"
+msgid "PREDICTIONS (6 numbers):\n"
+msgstr "پیش بینی ها (6 شماره):\n"
 
 msgid "Padre dei figli"
 msgstr "پدر بچه ها"
@@ -410,8 +402,8 @@ msgstr "10 و LOT"
 msgid " FREQUENCIES AND DELAYS"
 msgstr "فرکانس ها و تأخیرها"
 
-msgid " GENERAL STATISTICS:\\\\\\\\n"
-msgstr "آمار عمومی:\\\\\\\\\\\\\\\\n"
+msgid " GENERAL STATISTICS:\n"
+msgstr "آمار عمومی:\n"
 
 msgid " DRAWS ARCHIVE"
 msgstr "آرشیو قرعه کشی"
@@ -419,11 +411,11 @@ msgstr "آرشیو قرعه کشی"
 msgid " COMPLETE ANALYSIS"
 msgstr "تجزیه و تحلیل کامل"
 
-msgid " LAST 10eLOTTO DRAW:\\\\\\\\n"
-msgstr "آخرین قرعه کشی 10eLOTTO:\\\\\\\\\\\\\\\\n"
+msgid " LAST 10eLOTTO DRAW:\n"
+msgstr "آخرین قرعه کشی 10eLOTTO:\n"
 
-msgid " HOT NUMBERS (most drawn):\\\\\\\\n"
-msgstr "اعداد داغ (بیشترین ترسیم شده):\\\\\\\\\\\\\\\\n"
+msgid " HOT NUMBERS (most drawn):\n"
+msgstr "اعداد داغ (بیشترین ترسیم شده):\n"
 
 msgid " PREDICTIONS"
 msgstr "پیش بینی ها"

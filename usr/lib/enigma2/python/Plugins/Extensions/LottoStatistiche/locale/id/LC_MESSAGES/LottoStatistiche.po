@@ -1,13 +1,5 @@
 msgid ""
-msgstr ""
-"Project-Id-Version: enigma 2\n"
-"PO-Revision-Date: 2026-10-14 13:46+0000\n"
-"Last-Translator:  <EMAIL@ADDRESS>\n"
-"Language-Team: Indonesian <tp-id@googlegroups.com>\n"
-"Language: id\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=ASCII\n"
-"Content-Transfer-Encoding: 8bit\n"
+msgstr "Project-Id-Version: enigma 2\nPO-Revision-Date: 2026-10-14 13:46+0000\nLast-Translator:  <EMAIL@ADDRESS>\nLanguage-Team: Indonesian <tp-id@googlegroups.com>\nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\n"
 
 # LottoStatistiche translations
 # Copyright (C) 2025 Lululla Team
@@ -41,8 +33,8 @@ msgstr "Mulut mawar"
 msgid "Brutto"
 msgstr "Buruk"
 
-msgid "COLD NUMBERS (least drawn):\\\\\\\\n"
-msgstr "ANGKA DINGIN (paling sedikit ditarik):\\\\\\\\\\\\\\\\n"
+msgid "COLD NUMBERS (least drawn):\n"
+msgstr "ANGKA DINGIN (paling sedikit ditarik):\n"
 
 msgid "Cacciatore"
 msgstr "Pemain sepak bola"
@@ -140,8 +132,8 @@ msgstr "Saudara laki-laki"
 msgid "Fune"
 msgstr "Tali"
 
-msgid "GENERAL STATISTICS:\\\\\\\\n"
-msgstr "STATISTIK UMUM:\\\\\\\\\\\\\\\\n"
+msgid "GENERAL STATISTICS:\n"
+msgstr "STATISTIK UMUM:\n"
 
 msgid "Gatta"
 msgstr "Kucing"
@@ -155,8 +147,8 @@ msgstr "Agung"
 msgid "Guardia"
 msgstr "Penjaga"
 
-msgid "HOT NUMBERS (most drawn):\\\\\\\\n"
-msgstr "ANGKA PANAS (paling banyak digambar):\\\\\\\\\\\\\\\\n"
+msgid "HOT NUMBERS (most drawn):\n"
+msgstr "ANGKA PANAS (paling banyak digambar):\n"
 
 msgid "Italia"
 msgstr ""
@@ -182,8 +174,8 @@ msgstr "Kesalahan pembaruan lotre"
 msgid "MAIN MENU - LOTTO STATISTICS"
 msgstr "MENU UTAMA - STATISTIK LOTTO"
 
-msgid "MAX DELAYS:\\\\\\\\n"
-msgstr "PENUNDAAN MAKSIMUM:\\\\\\\\\\\\\\\\n"
+msgid "MAX DELAYS:\n"
+msgstr "PENUNDAAN MAKSIMUM:\n"
 
 msgid "Madonna"
 msgstr ""
@@ -245,8 +237,8 @@ msgstr "Mata"
 msgid "Oste"
 msgstr "Keju"
 
-msgid "PREDICTIONS (6 numbers):\\\\\\\\n"
-msgstr "PREDIKSI (6 angka):\\\\\\\\\\\\\\\\n"
+msgid "PREDICTIONS (6 numbers):\n"
+msgstr "PREDIKSI (6 angka):\n"
 
 msgid "Padre dei figli"
 msgstr "Ayah dari anak-anak"
@@ -410,8 +402,8 @@ msgstr "10 dan BANYAK"
 msgid " FREQUENCIES AND DELAYS"
 msgstr "FREKUENSI DAN PENUNDAAN"
 
-msgid " GENERAL STATISTICS:\\\\\\\\n"
-msgstr "STATISTIK UMUM:\\\\\\\\\\\\\\\\n"
+msgid " GENERAL STATISTICS:\n"
+msgstr "STATISTIK UMUM:\n"
 
 msgid " DRAWS ARCHIVE"
 msgstr "GAMBAR ARSIP"
@@ -419,11 +411,11 @@ msgstr "GAMBAR ARSIP"
 msgid " COMPLETE ANALYSIS"
 msgstr "ANALISIS LENGKAP"
 
-msgid " LAST 10eLOTTO DRAW:\\\\\\\\n"
-msgstr "UNDIAN 10eLOTTO TERAKHIR:\\\\\\\\\\\\\\\\n"
+msgid " LAST 10eLOTTO DRAW:\n"
+msgstr "UNDIAN 10eLOTTO TERAKHIR:\n"
 
-msgid " HOT NUMBERS (most drawn):\\\\\\\\n"
-msgstr "ANGKA PANAS (paling banyak digambar):\\\\\\\\\\\\\\\\n"
+msgid " HOT NUMBERS (most drawn):\n"
+msgstr "ANGKA PANAS (paling banyak digambar):\n"
 
 msgid " PREDICTIONS"
 msgstr "PREDIKSI"
