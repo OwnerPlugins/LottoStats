@@ -1,14 +1,5 @@
 msgid ""
-msgstr ""
-"Project-Id-Version: enigma 2\n"
-"PO-Revision-Date: 2026-10-14 13:53+0000\n"
-"Last-Translator:  <EMAIL@ADDRESS>\n"
-"Language-Team: Vietnamese <translation-team-vi@lists.sourceforge.net>\n"
-"Language: vi\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=ASCII\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=1; plural=0;\n"
+msgstr "Project-Id-Version: enigma 2\nPO-Revision-Date: 2026-10-14 13:53+0000\nLast-Translator:  <EMAIL@ADDRESS>\nLanguage-Team: Vietnamese <translation-team-vi@lists.sourceforge.net>\nLanguage: vi\nPlural-Forms: nplurals=1; plural=0;\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\n"
 
 # LottoStatistiche translations
 # Copyright (C) 2025 Lululla Team
@@ -42,7 +33,7 @@ msgstr ""
 msgid "Brutto"
 msgstr ""
 
-msgid "COLD NUMBERS (least drawn):\\\\\\\\n"
+msgid "COLD NUMBERS (least drawn):\n"
 msgstr ""
 
 msgid "Cacciatore"
@@ -141,7 +132,7 @@ msgstr ""
 msgid "Fune"
 msgstr ""
 
-msgid "GENERAL STATISTICS:\\\\\\\\n"
+msgid "GENERAL STATISTICS:\n"
 msgstr ""
 
 msgid "Gatta"
@@ -156,7 +147,7 @@ msgstr ""
 msgid "Guardia"
 msgstr ""
 
-msgid "HOT NUMBERS (most drawn):\\\\\\\\n"
+msgid "HOT NUMBERS (most drawn):\n"
 msgstr ""
 
 msgid "Italia"
@@ -183,7 +174,7 @@ msgstr ""
 msgid "MAIN MENU - LOTTO STATISTICS"
 msgstr ""
 
-msgid "MAX DELAYS:\\\\\\\\n"
+msgid "MAX DELAYS:\n"
 msgstr ""
 
 msgid "Madonna"
@@ -246,7 +237,7 @@ msgstr ""
 msgid "Oste"
 msgstr ""
 
-msgid "PREDICTIONS (6 numbers):\\\\\\\\n"
+msgid "PREDICTIONS (6 numbers):\n"
 msgstr ""
 
 msgid "Padre dei figli"
@@ -411,7 +402,7 @@ msgstr ""
 msgid " FREQUENCIES AND DELAYS"
 msgstr ""
 
-msgid " GENERAL STATISTICS:\\\\\\\\n"
+msgid " GENERAL STATISTICS:\n"
 msgstr ""
 
 msgid " DRAWS ARCHIVE"
@@ -420,10 +411,10 @@ msgstr ""
 msgid " COMPLETE ANALYSIS"
 msgstr ""
 
-msgid " LAST 10eLOTTO DRAW:\\\\\\\\n"
+msgid " LAST 10eLOTTO DRAW:\n"
 msgstr ""
 
-msgid " HOT NUMBERS (most drawn):\\\\\\\\n"
+msgid " HOT NUMBERS (most drawn):\n"
 msgstr ""
 
 msgid " PREDICTIONS"
