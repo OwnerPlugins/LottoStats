@@ -84,7 +84,7 @@ echo "Installing plugin files..."
 mkdir -p "$PLUGINPATH"
 
 # Cerca la cartella LottoStatistiche
-SOURCE_DIR=$(find "$TMPPATH" -type d -iname "LottoStatistiche" 2>/dev/null | head -1)
+SOURCE_DIR=$(find "$TMPPATH" -type d -iname "LottoStatistiche" 2>/dev/null | head -n 1)
 
 if [ -n "$SOURCE_DIR" ]; then
     echo "Found plugin directory: $SOURCE_DIR"
@@ -114,7 +114,7 @@ else
     if [ $FOUND -eq 0 ]; then
         echo "Could not find plugin files in extracted archive"
         echo "Available directories in tmp:"
-        find "$TMPPATH" -type d | head -20
+        find "$TMPPATH" -type d | head -n 20
         cleanup
         exit 1
     fi
@@ -126,7 +126,7 @@ echo "Verifying installation..."
 if [ -d "$PLUGINPATH" ] && [ -n "$(ls -A "$PLUGINPATH" 2>/dev/null)" ]; then
     echo "Plugin directory found and not empty: $PLUGINPATH"
     echo "Contents:"
-    ls -la "$PLUGINPATH/" | head -10
+    ls -la "$PLUGINPATH/" | head -n 10
 else
     echo "Plugin installation failed or directory is empty!"
     cleanup
@@ -157,7 +157,7 @@ fi
 
 [ -z "$distro_value" ] && distro_value="Unknown"
 [ -z "$distro_version" ] && distro_version="Unknown"
-python_vers=$(python --version 2>&1)
+python_vers=$( (python --version || python3 --version) 2>&1 | grep '^Python' | head -n 1)
 
 cat <<EOF
 
@@ -165,7 +165,7 @@ cat <<EOF
 #               INSTALLED SUCCESSFULLY                  #
 #          LottoStatistiche - Lotto Statistics          #
 #########################################################
-#           your Device will RESTART Now                #
+#       Please RESTART the GUI manually to use it       #
 #########################################################
 ^^^^^^^^^^Debug information:
 BOX MODEL: $box_type
